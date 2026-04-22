@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Coiny&family=Sono:wght,MONO@200..800,1&display=swap" rel="stylesheet">
+    <title>¡Hoy Aprendí!</title>
+  </head>
+  <body>
+    <header class="header">
+      
+      <div class="logo">
+      <img 
+      src="logo.png" 
+      height="68" width="68" 
+      alt="Logo de Hoy Aprendí" />
+      </div>
+
+      <h1>Hoy Aprendí</h1>
+      <button>Compartir un dato</button>
+    </header>
+
+    <form class="fact-form">
+      <input type="text" placeholder="Comparte un dato con el mundo..." />
+      <span>200</span>
+      <input type="text" placeholder="Fuente confiable..." />
+      <select>
+        <option value="">Elegir categoría:</option>
+        <option value="technology">Tecnología</option>
+        <option value="science">Ciencia</option>
+        <option value="finance">Finanzas</option>
+      </select>
+      <button>Publicar</button>
+    </form>
+
+    <main class="main">
+      <aside>
+        <ul>
+          <li class="category"><button>Todos</button></li>
+          <li class="category">
+            <button>Tecnología</button>
+          </li>
+          <li class="category">
+            <button>Ciencia</button>
+          </li>
+        </ul>
+      </aside>
+
+      <section>
+        <ul>
+          <li class="fact">
+            <p>
+              React está siendo desarrollado por Meta (anteriormente Facebook)
+              <a href="https://opensource.fb.com/" target="_blank">(Fuente)</a>
+              
+            </p>
+
+            <span class="tag">#tecnología#</span>
+            
+            
+            <div class="vote-buttons">
+              <button>👍 <strong>24</strong></button>
+              <button>🤯 <strong>9</strong></button>
+              <button>⛔️ <strong>4</strong></button>
+            </div>
+          </li>
+          <li class="fact">
+            <p>
+              Los padres millennials pasan 3 veces más tiempo con sus hijos que 
+              sus propios padres. En 1982, el 43% de los padres nunca habían 
+              cambiado un pañal. Hoy, ese número ha bajado al 3%.
+              <a
+                href="https://www.mother.ly/parenting/millennial-dads-spend-more-time-with-their-kids"
+                target="_blank"
+                >(Fuente)</a
+              >
+            </p>
+
+            <span class="tag">#sociedad#</span>
+            <div>
+              <button>👍 <strong>11</strong></button>
+              <button>🤯 <strong>2</strong></button>
+              <button>⛔️ <strong>0</strong></button>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
